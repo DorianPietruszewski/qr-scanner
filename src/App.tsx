@@ -63,7 +63,7 @@ const App = ({ supabase }: AppProps) => {
   }
 
   return session
-    ? <GamePage client={supabase} session={session} onSignOut={signOut} />
+    ? <GamePage client={supabase} onSignOut={signOut} />
     : <LoginPage supabase={supabase} />
 }
 

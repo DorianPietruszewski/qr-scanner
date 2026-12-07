@@ -14,6 +14,12 @@ dist-ssr
 .env*
 !.env.example
 additional-graphics/
+codes.csv
+game_questions.csv
+station_codes.csv
+station-qr-codes.html
+supabase-sql/
+/GeneratedQR/
 
 # Editor directories and files
 .vscode/*
